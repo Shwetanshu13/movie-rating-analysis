@@ -13,7 +13,7 @@
 
 **Institution / Course:** CSBB 422 – Big Data Analytics (Lab Project)  
 **Project Title (Approved):** Movie Rating Analysis  
-**Repository:** [https://github.com/vinayakpawar777/movie-rating-analysis.git](https://github.com/vinayakpawar777/movie-rating-analysis.git)  
+**Repository:** [https://github.com/Shwetanshu13/movie-rating-analysis.git](https://github.com/Shwetanshu13/movie-rating-analysis.git)  
 **Group Name:** `Clueless Coders`  
 
 ### Group Members & Project Contributions
